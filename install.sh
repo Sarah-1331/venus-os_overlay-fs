@@ -43,7 +43,7 @@ else
 
 
     # download nightly build
-    url="https://github.com/mr-manuel/venus-os_${appName}/archive/refs/heads/master.zip"
+    url="https://github.com/Sarah-1331/venus-os_${appName}/archive/refs/heads/master.zip"
 
     echo "Downloading from: $url"
     wget -O "/tmp/venus-os_${appName}.zip" "$url"
