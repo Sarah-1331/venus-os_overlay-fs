@@ -39,5 +39,5 @@ else
     echo "The overlay-fs installation and data were kept."
 fi
 
-echo "The overlay-fs app was uninstalled. Please reboot."
+echo "The overlay-fs app was uninstalled. Restart affected Venus OS services to apply the changes."
 echo
